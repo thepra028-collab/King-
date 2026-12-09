@@ -1,0 +1,6 @@
+{
+  "name": "CineForge",
+  "description": "AI video creation studio that transforms prompts into multi-scene storyboards, AI-generated visuals, voiceovers, captions, and exportable MP4 videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

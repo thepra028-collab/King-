@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">CineForge</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_vault">My Videos</string>
+    <string name="hero_badge">UNLIMITED STUDIO</string>
+    <string name="hero_title">Direct Your Next Video</string>
+    <string name="hero_subtitle">Turn any idea into a multi-scene storyboard with voiceover, motion, and exportable MP4.</string>
+    <string name="sample_ai_notice_title">Sample AI Mode Active</string>
+    <string name="sample_ai_notice_body">AI scripts &amp; scene frames use local sample responses because Firebase is not enabled. Enable Firebase AI Logic in AI Studio anytime to connect live Gemini models. MP4 rendering &amp; export run natively on device.</string>
+    <string name="prompt_label">Video Idea or Script Prompt</string>
+    <string name="prompt_placeholder">e.g., A lone astronaut discovering an ancient golden city floating above Saturn\'s rings…</string>
+    <string name="style_section_title">Visual Direction</string>
+    <string name="aspect_section_title">Frame Format</string>
+    <string name="scenes_section_title">Scene Length (Unlimited Renders)</string>
+    <string name="production_options_title">Production Pipeline</string>
+    <string name="option_voiceover">AI Voiceover (Device TTS)</string>
+    <string name="option_captions">Burned-in Cinema Captions</string>
+    <string name="option_motion">Ken Burns Camera Motion</string>
+    <string name="cta_generate_storyboard">Generate Storyboard</string>
+    <string name="cta_render_video">Render &amp; Save MP4</string>
+    <string name="cta_add_scene">Add Scene</string>
+    <string name="vault_title">Video Vault</string>
+    <string name="vault_subtitle">Unlimited local MP4 creations</string>
+    <string name="vault_empty_title">Your Cinema Vault is Empty</string>
+    <string name="vault_empty_body">Create your first multi-scene video in the Studio. Every render exports as a real MP4 you can play, save to Gallery, or share.</string>
+    <string name="cta_create_first">Open Studio</string>
+    <string name="action_save_gallery">Save to Gallery</string>
+    <string name="action_share_mp4">Share MP4</string>
+    <string name="action_remix">Remix</string>
+    <string name="action_delete">Delete</string>
+    <string name="saved_to_gallery_msg">Saved MP4 to Movies/CineForge in your Gallery!</string>
+    <string name="cd_hero_banner">CineForge studio lighting backdrop</string>
+    <string name="cd_empty_vault">Empty cinema vault illustration</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play_pause">Play or pause video</string>
+    <string name="cd_mute_toggle">Toggle audio mute</string>
+</resources>
